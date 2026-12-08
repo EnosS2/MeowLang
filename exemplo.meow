@@ -1,0 +1,15 @@
+meow vidas = 7;
+meow peso = 4.5;
+meow gato2;
+gato2 = (vidas + 3) * 2;
+sniff (peso > 4.0) purr
+    peso = peso - 0.5;
+nap hiss purr
+    peso = peso / 2;
+nap
+chase (vidas < 10) purr
+    vidas = vidas + 1;
+nap
+sniff (gato2 == 20) purr
+    meow r2d2 = gato2 * 0.25;
+nap

@@ -1,0 +1,4 @@
+meow vidas = 7;
+chase (vidas < 10) purr
+    vidas = vidas + 1;
+nap
