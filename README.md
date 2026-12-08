@@ -21,6 +21,8 @@ Na pasta do projeto:
 python3 main.py arquivo.meow
 ```
 
+A extensão não importa: um arquivo `.txt` com código MeowLang também funciona (`python3 main.py programa.txt`).
+
 Exemplos incluídos:
 
 ```
